@@ -33,6 +33,8 @@ Atau buka `/plugin`, pilih marketplace `asr-skill`, lalu pasang dari daftar.
 | last30days | mvanhorn/last30days-skill |
 | career-ops | career-ops-hq/career-ops |
 | diagram-design | cathrynlavery/diagram-design |
+| ecc-picks (context-budget, database-migrations, e2e-testing, postgres-patterns, search-first) | affaan-m/everything-claude-code |
+| taste-skill | Leonxlnx/taste-skill |
 | graphify | Graphify-Labs/graphify |
 | hyperframes | heygen-com/hyperframes |
 | marketing-skills | coreyhaines31/marketingskills |

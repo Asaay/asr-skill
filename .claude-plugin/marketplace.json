@@ -419,6 +419,43 @@
       },
       "homepage": "https://github.com/Panniantong/Agent-Reach",
       "category": "productivity"
+    },
+    {
+      "name": "ecc-picks",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/affaan-m/everything-claude-code.git",
+        "path": "skills"
+      },
+      "strict": false,
+      "skills": [
+        "./context-budget",
+        "./database-migrations",
+        "./e2e-testing",
+        "./postgres-patterns",
+        "./search-first"
+      ],
+      "description": "Five skills picked from Everything Claude Code: context-budget, database-migrations, e2e-testing, postgres-patterns, search-first.",
+      "author": {
+        "name": "affaan-m"
+      },
+      "homepage": "https://github.com/affaan-m/everything-claude-code",
+      "license": "MIT",
+      "category": "development"
+    },
+    {
+      "name": "taste-skill",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      },
+      "description": "Anti-slop frontend design: design and review original websites, landing pages and dashboards, checked in a real browser.",
+      "author": {
+        "name": "Leonxlnx"
+      },
+      "homepage": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "category": "design"
     }
   ]
 }
