@@ -9,7 +9,6 @@
   "plugins": [
     {
       "name": "agent-skills",
-      "version": "0.6.19",
       "source": {
         "source": "github",
         "repo": "addyosmani/agent-skills"
@@ -29,7 +28,6 @@
     },
     {
       "name": "bmad-core-tools",
-      "version": "7.2.1",
       "description": "Required base for BMad plugins: BMad Agent (setup, updates, help), adaptive document facilitation, brainstorming, deep research, party mode, and multi-lens review.",
       "author": {
         "name": "Brian (BMad) Madison"
@@ -56,7 +54,6 @@
     },
     {
       "name": "bmad-method",
-      "version": "7.2.1",
       "description": "AI software delivery from idea to release with Mary, John, Sally, Winston, Sofia, and Amelia, plus right-sized build and review workflows. (Requires bmad-core-tools)",
       "author": {
         "name": "Brian (BMad) Madison"
@@ -88,8 +85,7 @@
         "repo": "career-ops-hq/career-ops"
       },
       "description": "Open-source AI job search that runs locally in your AI coding CLI: scan job portals, evaluate listings into a structured A-H report with a 1-5 score, tailor your CV, track applications",
-      "category": "productivity",
-      "version": "1.41.0"
+      "category": "productivity"
     },
     {
       "name": "diagram-design",
@@ -104,8 +100,7 @@
         "source": "github",
         "repo": "Graphify-Labs/graphify"
       },
-      "description": "Turn any folder of code, docs, papers, images, or videos into a queryable knowledge graph with AST parsing, Leiden community detection, and local MCP tools.",
-      "version": "0.9.130"
+      "description": "Turn any folder of code, docs, papers, images, or videos into a queryable knowledge graph with AST parsing, Leiden community detection, and local MCP tools."
     },
     {
       "name": "hyperframes",
@@ -152,7 +147,6 @@
         "source": "github",
         "repo": "mattpocock/skills"
       },
-      "version": "1.3.2",
       "description": "Matt Pocock's agent skills for real engineering (grilling, spec/ticket flows, TDD, code review, domain modelling and more).",
       "category": "engineering",
       "keywords": [
@@ -197,8 +191,7 @@
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "source": {
         "source": "npm",
-        "package": "rea-agents",
-        "version": "7.0.0"
+        "package": "rea-agents"
       },
       "category": "development"
     },
@@ -212,7 +205,6 @@
     },
     {
       "name": "bmad-toolsmith",
-      "version": "7.2.1",
       "description": "Build, convert, review, package, migrate, and evaluate standalone or BMad skills, memory agents, and custom modules with Smithy and bmad-eval. (Requires bmad-core-tools)",
       "author": {
         "name": "Brian (BMad) Madison"
@@ -238,7 +230,6 @@
     },
     {
       "name": "bmad-founder",
-      "version": "7.2.1",
       "description": "Nadia, the Founder Advisor: startup diagnostics, customer evidence, Python runway and cap-table math, pitch decks, and an investor Pitch Room. (Requires bmad-core-tools)",
       "author": {
         "name": "Brian (BMad) Madison"
@@ -265,7 +256,6 @@
     },
     {
       "name": "bmad-creative",
-      "version": "7.2.1",
       "description": "Clio, the Creative Director: voice-grounded talks, essays, scripts, stories, worlds, visual decks, and non-code creative problem solving. (Requires bmad-core-tools)",
       "author": {
         "name": "Brian (BMad) Madison"
@@ -291,7 +281,6 @@
     },
     {
       "name": "bmad-tea",
-      "version": "4.10.3",
       "description": "Murat, the Test Architect: risk-based test strategy, framework setup, automation, test review, NFR assessment, traceability, and release gates. (Requires bmad-core-tools)",
       "author": {
         "name": "Brian (BMad) Madison"
@@ -317,7 +306,6 @@
     },
     {
       "name": "bmad-loop",
-      "version": "0.13.2",
       "description": "Unattended ticket-tree build orchestrator: wires and resolves autonomous implementation, verification, and commit loops across coding agents. (Requires bmad-core-tools and bmad-method)",
       "author": {
         "name": "Brian (BMad) Madison"
