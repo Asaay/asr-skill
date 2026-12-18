@@ -24,8 +24,13 @@ Atau buka `/plugin`, pilih marketplace `asr-skill`, lalu pasang dari daftar.
 
 | Plugin | Sumber asli |
 |---|---|
+| agent-reach | Panniantong/Agent-Reach |
 | agent-skills | addyosmani/agent-skills |
-| bmad-core-tools, bmad-method | bmad-code-org/bmad-plugins |
+| archify (archify + archify-pr) | tt-a1i/archify |
+| bmad-core-tools, bmad-method, bmad-creative, bmad-founder, bmad-loop, bmad-tea, bmad-toolsmith | bmad-code-org/bmad-plugins |
+| cli-anything | HKUDS/CLI-Anything |
+| impeccable | pbakaus/impeccable |
+| last30days | mvanhorn/last30days-skill |
 | career-ops | career-ops-hq/career-ops |
 | diagram-design | cathrynlavery/diagram-design |
 | graphify | Graphify-Labs/graphify |
