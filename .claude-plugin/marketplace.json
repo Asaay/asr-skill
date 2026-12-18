@@ -1,0 +1,214 @@
+{
+  "name": "asr-skill",
+  "owner": {
+    "name": "Asaay"
+  },
+  "metadata": {
+    "description": "Personal marketplace: plugins I use across devices, pointing to their original repos."
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "version": "0.6.19",
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/agent-skills"
+      },
+      "description": "Production-grade engineering skills covering every phase of software development: spec, plan, build, verify, review, and ship.",
+      "homepage": "https://github.com/addyosmani/agent-skills",
+      "license": "MIT",
+      "keywords": [
+        "skills",
+        "agents",
+        "engineering",
+        "spec",
+        "tdd",
+        "review",
+        "ship"
+      ]
+    },
+    {
+      "name": "bmad-core-tools",
+      "version": "7.2.1",
+      "description": "Required base for BMad plugins: BMad Agent (setup, updates, help), adaptive document facilitation, brainstorming, deep research, party mode, and multi-lens review.",
+      "author": {
+        "name": "Brian (BMad) Madison"
+      },
+      "homepage": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "repository": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "license": "MIT",
+      "keywords": [
+        "bmad",
+        "agents",
+        "facilitation",
+        "brainstorming",
+        "research",
+        "review",
+        "skills"
+      ],
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/bmad-code-org/bmad-plugins.git",
+        "path": "plugins/core-tools"
+      },
+      "category": "Productivity",
+      "strict": true
+    },
+    {
+      "name": "bmad-method",
+      "version": "7.2.1",
+      "description": "AI software delivery from idea to release with Mary, John, Sally, Winston, Sofia, and Amelia, plus right-sized build and review workflows. (Requires bmad-core-tools)",
+      "author": {
+        "name": "Brian (BMad) Madison"
+      },
+      "homepage": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "repository": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "license": "MIT",
+      "keywords": [
+        "bmad",
+        "agile",
+        "specs",
+        "architecture",
+        "ux",
+        "tickets",
+        "development"
+      ],
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/bmad-code-org/bmad-plugins.git",
+        "path": "plugins/method"
+      },
+      "category": "Developer Tools",
+      "strict": true
+    },
+    {
+      "name": "career-ops",
+      "source": {
+        "source": "github",
+        "repo": "career-ops-hq/career-ops"
+      },
+      "description": "Open-source AI job search that runs locally in your AI coding CLI: scan job portals, evaluate listings into a structured A-H report with a 1-5 score, tailor your CV, track applications",
+      "category": "productivity",
+      "version": "1.41.0"
+    },
+    {
+      "name": "diagram-design",
+      "source": {
+        "source": "github",
+        "repo": "cathrynlavery/diagram-design"
+      }
+    },
+    {
+      "name": "graphify",
+      "source": {
+        "source": "github",
+        "repo": "Graphify-Labs/graphify"
+      },
+      "description": "Turn any folder of code, docs, papers, images, or videos into a queryable knowledge graph with AST parsing, Leiden community detection, and local MCP tools.",
+      "version": "0.9.130"
+    },
+    {
+      "name": "hyperframes",
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      },
+      "description": "Recommended: every bundled HyperFrames skill in one versioned bundle; community skills install on demand. Create and render videos from HTML: the contract, film, captions, overlays, motion and look references, the CLI, the registry, media, Figma, slideshows and Remotion ports.",
+      "homepage": "https://hyperframes.heygen.com",
+      "category": "development",
+      "keywords": [
+        "hyperframes",
+        "video",
+        "html",
+        "animation",
+        "composition",
+        "captions",
+        "agent-skills"
+      ],
+      "license": "Apache-2.0",
+      "skills": [
+        "./skills/hyperframes",
+        "./skills/hyperframes-cli",
+        "./skills/hyperframes-registry",
+        "./skills/media-use",
+        "./skills/reverse-any-video",
+        "./skills/style-sampling",
+        "./skills/figma",
+        "./skills/slideshow",
+        "./skills/remotion-to-hyperframes"
+      ]
+    },
+    {
+      "name": "marketing-skills",
+      "description": "53 marketing skills for technical marketers and founders: CRO, copywriting, cold email, prospecting, SEO, AI SEO, paid ads, SMS, ad creative, video production, image generation, co-marketing, churn prevention, pricing, referrals, revenue operations, sales enablement, customer research, site architecture, comprehensive AARRR-structured marketing plans, public relations and earned media, offer design, event marketing and webinars, and more",
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      },
+      "version": "1.3.2",
+      "description": "Matt Pocock's agent skills for real engineering (grilling, spec/ticket flows, TDD, code review, domain modelling and more).",
+      "category": "engineering",
+      "keywords": [
+        "engineering",
+        "skills",
+        "tdd",
+        "code-review",
+        "grilling"
+      ]
+    },
+    {
+      "name": "ppt-master",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hugohe3/ppt-master.git",
+        "path": "skills"
+      },
+      "description": "Generate natively editable PPTX from PDF / DOCX / URL / Markdown — real DrawingML shapes, text boxes, charts, and animations. Note: run `pip install -r requirements.txt` inside the installed plugin directory for the Python post-processing scripts to work.",
+      "author": {
+        "name": "Hugo He",
+        "email": "heyug3@gmail.com",
+        "url": "https://www.hehugo.com/"
+      },
+      "homepage": "https://github.com/hugohe3/ppt-master",
+      "repository": "https://github.com/hugohe3/ppt-master",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "pptx",
+        "presentation",
+        "powerpoint",
+        "svg",
+        "drawingml",
+        "ai",
+        "skill",
+        "office",
+        "document-conversion"
+      ]
+    },
+    {
+      "name": "rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "source": {
+        "source": "npm",
+        "package": "rea-agents",
+        "version": "7.0.0"
+      },
+      "category": "development"
+    },
+    {
+      "name": "understand-anything",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Egonex-AI/Understand-Anything.git",
+        "path": "understand-anything-plugin"
+      }
+    }
+  ]
+}
